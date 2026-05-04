@@ -258,20 +258,80 @@ h4 {
   color: var(--primary-color);
 }
 
-/* --- RESPONSIVE DESIGN (For Phones) --- */
+/* --- RESPONSIVE DESIGN (For Phones & Tablets) --- */
 @media (max-width: 900px) {
+  .hero-section {
+    padding: 80px 20px 40px;
+  }
+
   .hero-container {
     flex-direction: column;
+    align-items: center;
     text-align: center;
-    gap: 40px;
+    display: block; /* Removing flex here to enforce strict block margins */
   }
+
+  .hero-text-box {
+    margin-bottom: 120px !important; /* The nuclear option: forces huge space under the button */
+  }
+
   .heading-primary {
-    font-size: 2.8rem;
+    font-size: 2.5rem;
+  }
+
+  /* The locked-in invisible box */
+  .hero-image-gallery {
+    width: 320px;
+    height: 380px;
+    position: relative;
+    margin: 0 auto;
+    margin-bottom: 60px; /* Space before the Reviews section */
+  }
+
+  /* Locking the images to exact pixels inside that box */
+  .img-1 {
+    width: 170px;
+    height: 190px;
+    top: 0;
+    right: 0;
+  }
+
+  .img-2 {
+    width: 190px;
+    height: 220px;
+    bottom: 0;
+    right: 15px;
+  }
+
+  .img-3 {
+    width: 150px;
+    height: 180px;
+    top: 100px;
+    left: 0;
+  }
+}
+
+/* For Extra Small Phones */
+@media (max-width: 400px) {
+  .hero-text-box {
+    margin-bottom: 100px !important;
   }
   .hero-image-gallery {
-    width: 100%;
-    max-width: 500px;
-    margin: 0 auto;
-    height: 400px;
+    width: 280px;
+    height: 340px;
+  }
+  .img-1 {
+    width: 140px;
+    height: 160px;
+  }
+  .img-2 {
+    width: 160px;
+    height: 190px;
+    right: 10px;
+  }
+  .img-3 {
+    width: 130px;
+    height: 150px;
+    top: 90px;
   }
 }
